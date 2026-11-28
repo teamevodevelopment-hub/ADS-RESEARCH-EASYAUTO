@@ -1,0 +1,8 @@
+# Machine-specific graphify files (recreated automatically on each computer)
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/cache/last_query_stamp
+graphify-out/cache/stat-index.json
+
+# Claude Code hooks point to this computer's graphify path; run `graphify claude install` on each computer instead
+.claude/

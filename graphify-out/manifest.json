@@ -1,0 +1,80 @@
+{
+  "competitors/401auto.md": {
+    "mtime": 1795886795.8088384,
+    "seen": 1795887079.2190607,
+    "ast_hash": "1411dc19d6cc1581a9db0f60a8adf889",
+    "semantic_hash": "1411dc19d6cc1581a9db0f60a8adf889"
+  },
+  "competitors/carloanscanada.md": {
+    "mtime": 1795886795.9433484,
+    "seen": 1795887079.2190607,
+    "ast_hash": "79977910f35b91efe2b0bb1a3fcc79f8",
+    "semantic_hash": "79977910f35b91efe2b0bb1a3fcc79f8"
+  },
+  "easyauto/website-review.md": {
+    "mtime": 1795886796.1040964,
+    "seen": 1795887079.2190607,
+    "ast_hash": "ddec0c1b3a7eaf56ddec1e6782477371",
+    "semantic_hash": "ddec0c1b3a7eaf56ddec1e6782477371"
+  },
+  "keywords/401auto-keyword-history.md": {
+    "mtime": 1795886796.0417333,
+    "seen": 1795887079.2190607,
+    "ast_hash": "4d3c6277a23065ff48c040c0a34ab71d",
+    "semantic_hash": "4d3c6277a23065ff48c040c0a34ab71d"
+  },
+  "research-notes/data-sources-and-limitations.md": {
+    "mtime": 1795886796.2422583,
+    "seen": 1795887079.2190607,
+    "ast_hash": "0ddc6b114088cea347d44a8c2620094b",
+    "semantic_hash": "0ddc6b114088cea347d44a8c2620094b"
+  },
+  "strategy/google-ads-campaign-strategy.md": {
+    "mtime": 1795886796.1708915,
+    "seen": 1795887079.2190607,
+    "ast_hash": "3672493b33750e4c6785517260b237bb",
+    "semantic_hash": "3672493b33750e4c6785517260b237bb"
+  },
+  "competitors/automallloans.md": {
+    "mtime": 1795887603.961476,
+    "seen": 1795887863.305593,
+    "ast_hash": "6d5e6381603a0540943e96e76e04f049",
+    "semantic_hash": "6d5e6381603a0540943e96e76e04f049"
+  },
+  "competitors/automobileendirect.md": {
+    "mtime": 1795887604.0961711,
+    "seen": 1795887863.305593,
+    "ast_hash": "df1a5b306975b9a0b57166e0cfd8f790",
+    "semantic_hash": "df1a5b306975b9a0b57166e0cfd8f790"
+  },
+  "competitors/carloans-ca.md": {
+    "mtime": 1795887604.0366495,
+    "seen": 1795887863.305593,
+    "ast_hash": "c6fd3bf9e94d2eccce48bf879c2813e2",
+    "semantic_hash": "c6fd3bf9e94d2eccce48bf879c2813e2"
+  },
+  "competitors/landscape-summary.md": {
+    "mtime": 1795888459.5273046,
+    "seen": 1795888754.5930712,
+    "ast_hash": "42ce7b367d433eb39e5e79e002c37fe8",
+    "semantic_hash": "42ce7b367d433eb39e5e79e002c37fe8"
+  },
+  "competitors/approvalgenie.md": {
+    "mtime": 1795888459.4595635,
+    "seen": 1795888754.5930712,
+    "ast_hash": "d0c07d5470055973b7629dc35e8d58cd",
+    "semantic_hash": "d0c07d5470055973b7629dc35e8d58cd"
+  },
+  "easyauto/apply-page-review.md": {
+    "mtime": 1795888129.9579444,
+    "seen": 1795888754.5930712,
+    "ast_hash": "c628ff7907d30f5d1ef437ca45fb0663",
+    "semantic_hash": "c628ff7907d30f5d1ef437ca45fb0663"
+  },
+  "easyauto/website-audit.md": {
+    "mtime": 1795890581.3113139,
+    "seen": 1795890870.036234,
+    "ast_hash": "17f0b3b632be760e17f960015ade9df7",
+    "semantic_hash": "17f0b3b632be760e17f960015ade9df7"
+  }
+}

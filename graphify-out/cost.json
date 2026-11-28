@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "date": "2026-11-28T17:31:19.225670+00:00",
+      "input_tokens": 97489,
+      "output_tokens": 0,
+      "files": 6
+    },
+    {
+      "date": "2026-11-28T17:44:44.729612+00:00",
+      "input_tokens": 95900,
+      "output_tokens": 0,
+      "files": 4
+    },
+    {
+      "date": "2026-11-28T17:59:28.204428+00:00",
+      "input_tokens": 101479,
+      "output_tokens": 0,
+      "files": 3
+    },
+    {
+      "date": "2026-11-28T18:34:43.818245+00:00",
+      "input_tokens": 88932,
+      "output_tokens": 0,
+      "files": 1
+    }
+  ],
+  "total_input_tokens": 383800,
+  "total_output_tokens": 0
+}
